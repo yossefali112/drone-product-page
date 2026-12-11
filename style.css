@@ -22,7 +22,7 @@ z-index: 100;}
 line-height: 1.1;}
 .navbar-header-center ol{display:flex;
 flex-wrap: wrap;
-gap: 8px clamp(14px, 3vw, 60px);
+gap: 8px clamp(24px, 3vw, 60px);
 margin: 0;
 padding-left: 18px;}
 
@@ -795,20 +795,22 @@ border: #101828;}
 color: white;
 font-size: 20px;
 font-weight: 300;
-margin-bottom: 30px;}
+margin-bottom: 14px;}
 
 .foot3 a{display: grid;
 color: white;
 font-size: 20px;
 font-weight: 300;
-margin-bottom: 30px;}
+margin-bottom: 14px;}
 
 .foot4 a{display: grid;
 color: white;
 font-size: 20px;
 font-weight: 300;
-margin-bottom: 30px;}
+margin-bottom: 14px;}
 
+
+.foot2 h2, .foot3 h2, .foot4 h2{margin: 0 0 8px; scroll-margin-top: 90px;}
 
 .footer{display: flex;
 flex-wrap: wrap;
@@ -990,7 +992,7 @@ line-height: 1.6;}
     padding: 8px 14px;
     border-radius: 18px;}
     .navbar-header-left{font-size: 20px;}
-    .navbar-header-center ol{gap: 4px 12px;
+    .navbar-header-center ol{gap: 4px 24px;
     padding-left: 14px;}
 
     .Home{width: 94%;}
@@ -1038,7 +1040,7 @@ line-height: 1.6;}
     .navbar-header{gap: 4px 10px;}
     .navbar-header-left{font-size: 18px;}
     .navbar-header-center ol{font-size: 12px;
-    gap: 4px 10px;}
+    gap: 4px 24px;}
 
     #DJI-Mavic-4{font-size: 26px;}
     .bold{font-size: 30px;}
